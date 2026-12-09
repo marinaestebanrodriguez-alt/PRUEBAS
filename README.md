@@ -11,3 +11,4 @@ Este proyecto ha sido creado con fines educativos y de práctica para aprender a
 * **Autora:** Marina
 * **Fecha de publicación:** 9 de diciembre de 2026
 * **Contacto:** marina.estebanrodriguez@alum.uca.es
+* **Campus:** Jerez de la Frontera
