@@ -53,6 +53,26 @@
             color: #ffffff;
             text-decoration: underline;
         }
+        .uca-link-container {
+            margin-top: 35px;
+            text-align: center;
+        }
+        .uca-banner {
+            display: inline-block;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            border: 2px solid #ffffff;
+        }
+        .uca-banner:hover {
+            transform: scale(1.03);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+        }
+        .uca-banner img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+        }
     </style>
 </head>
 <body>
@@ -69,6 +89,12 @@
             <li><strong>Fecha de publicación:</strong> 9 de diciembre de 2026</li>
             <li><strong>Contacto:</strong> <a href="mailto:marina.estebanrodriguez@alum.uca.es">marina.estebanrodriguez@alum.uca.es</a></li>
         </ul>
+
+        <div class="uca-link-container">
+            <a href="https://www.uca.es/" target="_blank" rel="noopener noreferrer" class="uca-banner" title="Ir a la web de la Universidad de Cádiz">
+                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='90' viewBox='0 0 320 90'><rect width='320' height='90' fill='%23ffffff'/><text x='50%25' y='45%25' dominant-baseline='middle' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='26' font-weight='bold' fill='%23c0392b'>Universidad de Cádiz</text><text x='50%25' y='74%25' dominant-baseline='middle' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='14' fill='%23333333'>Haz clic para visitar www.uca.es</text></svg>" alt="Universidad de Cádiz - Visitar página web">
+            </a>
+        </div>
     </div>
 </body>
 </html>
